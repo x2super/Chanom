@@ -6,11 +6,11 @@
 
 ชานมไข่มุกแก้วโปรดของเซิร์ฟเวอร์คุณ เปิดเพลงลื่น ฟังเพลิน ไม่มีสะดุด
 
-[![Website](https://img.shields.io/badge/Website-chanom.kasawa.top-brown?style=for-the-badge)](https://chanom.kasawa.top)
-[![Discord Bot](https://img.shields.io/badge/Discord-Music%20Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://chanom.kasawa.top)
+[![Website](https://img.shields.io/badge/Website-chanom.xyz-brown?style=for-the-badge)](https://chanom.xyz)
+[![Discord Bot](https://img.shields.io/badge/Discord-Music%20Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://chanom.xyz)
 [![Lavalink](https://img.shields.io/badge/Powered%20by-Lavalink%20v4-orange?style=for-the-badge)](https://lavalink.dev)
 
-**[🌐 เว็บไซต์ Chanom](https://chanom.kasawa.top)** · **[➕ เชิญบอทเข้าเซิร์ฟเวอร์](https://chanom.kasawa.top)**
+**[🌐 เว็บไซต์ Chanom](https://chanom.xyz)** · **[➕ เชิญบอทเข้าเซิร์ฟเวอร์](https://chanom.xyz)**
 
 </div>
 
@@ -31,7 +31,7 @@ Chanom คือบอทเพลงสำหรับ Discord ที่สร�
 - 🧩 รองรับการขยายตัวด้วย shards / clusters
 - 🇹🇭 พัฒนาโดยคนไทย เพื่อชุมชน Discord ไทย
 
-## 📈 เป้าหมายจำนวนเซิร์ฟเวอร์ (Guild Milestones)
+## 📈 เป้าหมายจำนวนเซิร์ฟเวอร์
 
 เส้นทางของ Chanom จากเซิร์ฟเวอร์แรก สู่ 100,000 เซิร์ฟเวอร์
 
@@ -55,7 +55,7 @@ xychart-beta
 
 ## 🔗 ลิงก์สำคัญ
 
-- 🌐 เว็บไซต์: https://chanom.kasawa.top
+- 🌐 เว็บไซต์: https://chanom.xyz
 - 🧋 เชิญ Chanom เข้าเซิร์ฟเวอร์ของคุณได้จากเว็บไซต์ด้านบน
 
 ## 👨‍💻 ผู้พัฒนา
