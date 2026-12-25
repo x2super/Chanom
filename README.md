@@ -12,6 +12,8 @@
 
 **[🌐 เว็บไซต์ Chanom](https://chanom.xyz)** · **[➕ เชิญบอทเข้าเซิร์ฟเวอร์](https://chanom.xyz)**
 
+[ภาษาไทย](#-chanom-คืออะไร) · [English](#-about-chanom)
+
 </div>
 
 ---
@@ -33,34 +35,66 @@ Chanom คือบอทเพลงสำหรับ Discord ที่สร�
 
 ## 📈 เป้าหมายจำนวนเซิร์ฟเวอร์
 
-เส้นทางของ Chanom จากเซิร์ฟเวอร์แรก สู่ 100,000 เซิร์ฟเวอร์
+ตอนนี้ Chanom อยู่ในระดับ **10,000 เซิร์ฟเวอร์** แล้ว
 
-```mermaid
-xychart-beta
-    title "Chanom Guild Milestones"
-    x-axis ["100", "500", "1,000", "5,000", "10,000", "50,000", "100,000"]
-    y-axis "Guilds" 0 --> 100000
-    bar [100, 500, 1000, 5000, 10000, 50000, 100000]
-```
+| สถานะ | เป้าหมาย | เซิร์ฟเวอร์ |
+| :---: | --- | ---: |
+| ✅ | 🌱 ก้าวแรก | 100 |
+| ✅ | 🌿 เริ่มเติบโต | 500 |
+| ✅ | 🌳 ชุมชนแรกพัน | 1,000 |
+| ✅ | 🚀 พุ่งทะยาน | 5,000 |
+| ✅ | 🏆 หมื่นเซิร์ฟเวอร์ | 10,000 |
+| ❌ | 👑 ครึ่งแสน | 50,000 |
+| ❌ | 💎 แสนเซิร์ฟเวอร์ | 100,000 |
 
-| 🎯 เป้าหมาย | เซิร์ฟเวอร์ |
-| --- | ---: |
-| 🌱 ก้าวแรก | 100 |
-| 🌿 เริ่มเติบโต | 500 |
-| 🌳 ชุมชนแรกพัน | 1,000 |
-| 🚀 พุ่งทะยาน | 5,000 |
-| 🏆 หมื่นเซิร์ฟเวอร์ | 10,000 |
-| 👑 ครึ่งแสน | 50,000 |
-| 💎 แสนเซิร์ฟเวอร์ | 100,000 |
+`██████████░░░░░░░░░░` 10,000 / 100,000 เซิร์ฟเวอร์
 
 ## 🔗 ลิงก์สำคัญ
 
 - 🌐 เว็บไซต์: https://chanom.xyz
 - 🧋 เชิญ Chanom เข้าเซิร์ฟเวอร์ของคุณได้จากเว็บไซต์ด้านบน
 
-## 👨‍💻 ผู้พัฒนา
+---
 
-สร้างและดูแลโดย **[Kasawa](https://github.com/x2super)**
+## ✨ About Chanom
+
+Chanom is a Discord music bot built to make playing music easy for every server.
+Search for songs, manage the queue, and tweak audio effects all in one place,
+powered by Lavalink v4 with shards and clusters ready to scale.
+
+## 🎵 Features
+
+- 🔍 Search and play music from multiple sources
+- 📃 Full queue system with flexible controls
+- 🎚️ A wide range of audio filters and effects
+- ⚡ Clear, smooth playback powered by Lavalink v4
+- 🧩 Built to scale with shards and clusters
+- 🇹🇭 Made in Thailand for the Thai Discord community
+
+## 📈 Guild Milestones
+
+Chanom is currently at the **10,000 servers** level.
+
+| Status | Milestone | Servers |
+| :---: | --- | ---: |
+| ✅ | 🌱 First steps | 100 |
+| ✅ | 🌿 Growing up | 500 |
+| ✅ | 🌳 First thousand | 1,000 |
+| ✅ | 🚀 Taking off | 5,000 |
+| ✅ | 🏆 Ten thousand servers | 10,000 |
+| ❌ | 👑 Fifty thousand | 50,000 |
+| ❌ | 💎 One hundred thousand | 100,000 |
+
+`██████████░░░░░░░░░░` 10,000 / 100,000 servers
+
+## 🔗 Links
+
+- 🌐 Website: https://chanom.xyz
+- 🧋 Invite Chanom to your server from the website above
+
+## 👨‍💻 Developer
+
+Built and maintained by **[Kasawa](https://github.com/x2super)**
 
 ---
 
